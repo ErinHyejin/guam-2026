@@ -168,17 +168,30 @@
   function renderGrid() {
     const table = $('schedule-table');
     const caption = el('caption', '', '2026.12.28~2027.1.1 전체 일정 · 항공은 각 공항 현지 시간');
-    const head = el('thead'); const hr = el('tr'); hr.append(el('th', '', '시간'));
+    const head = el('thead'); const hr = el('tr'); hr.append(el('th', '', '시간대'));
     data.days.forEach(day => { const th = el('th', '', day.label); th.scope = 'col'; hr.append(th); }); head.append(hr);
     const body = el('tbody');
-    const starts = [...new Set(data.days.flatMap(day => day.events.map(e => e.start)))].sort();
-    starts.forEach(time => {
-      const tr = el('tr'); const th = el('th', '', time === '00:00' ? '새벽' : time); th.scope = 'row'; tr.append(th);
+    const periods = [
+      {label:'새벽', from:'00:00', to:'06:00'},
+      {label:'오전', from:'06:00', to:'12:00'},
+      {label:'점심·오후', from:'12:00', to:'17:00'},
+      {label:'저녁', from:'17:00', to:'20:00'},
+      {label:'밤', from:'20:00', to:'24:00'}
+    ];
+    periods.forEach(period => {
+      const tr = el('tr'); const th = el('th', '', period.label); th.scope = 'row'; tr.append(th);
       data.days.forEach(day => {
-        const cell = el('td'); const events = day.events.filter(e => e.start === time);
+        const cell = el('td'); const events = day.events.filter(e => e.start >= period.from && e.start < period.to);
         if (events.length) {
           cell.dataset.kind = safeKind(events[0].kind);
-          events.forEach((event, i) => { if (i) cell.append(el('hr')); cell.append(el('strong', '', event.title), el('div', '', event.time)); if(event.alternative.length) cell.append(el('small', '', `대안: ${event.alternative.join(' · ')}`)); });
+          events.forEach((event, i) => {
+            if (i) cell.append(el('hr'));
+            cell.append(el('strong', '', event.title), el('div', '', event.time));
+            const state = event.kind === 'check' ? '확인 필요 · 연말 운영 또는 수속 미확정' : /^LJ\d+/.test(event.title) ? '항공권 확인 · 변경 여부 재확인' : '제안 일정';
+            cell.append(el('small', '', state));
+            event.details.forEach(text => cell.append(el('small', '', text)));
+            if (event.alternative.length) cell.append(el('small', '', `대안: ${event.alternative.join(' · ')}`));
+          });
         }
         tr.append(cell);
       }); body.append(tr);
