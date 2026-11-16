@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+.env*
+node_modules/
+artifacts/
+docs/qa.html
+docs/qa.js
+docs/qa-host.html
+docs/qa-host.js
