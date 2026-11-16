@@ -1,0 +1,19 @@
+{
+  "title": "File:(KOR-Incheon) Jin Air Boeing 737 MAX 8 HL8353 @ RKSI 2026-06-04.jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg/1280px-%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:(KOR-Incheon)_Jin_Air_Boeing_737_MAX_8_HL8353_@_RKSI_2026-06-04.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "artist": "S5A-0043",
+  "description": "Boeing 737 MAX 8 HL8353 - LJ44 (TAG-ICN)",
+  "name": "departure",
+  "file": "docs/assets/departure.webp",
+  "size": [
+    1280,
+    720
+  ],
+  "sha256": "965e462ae39a29e1c40f664fd03f2fa7319b5a1611e20f02d6d1ad477cbc6caf",
+  "changes": "Resized and WebP encoded; object-fit crop in display",
+  "illustration_only": true
+}

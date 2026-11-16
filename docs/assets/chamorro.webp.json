@@ -1,0 +1,19 @@
+{
+  "title": "File:Chamorro Village1.JPG",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Chamorro_Village1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chamorro_Village1.JPG/1280px-Chamorro_Village1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Chamorro_Village1.JPG",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Abasaa",
+  "description": "Chamorro Village",
+  "name": "chamorro",
+  "file": "docs/assets/chamorro.webp",
+  "size": [
+    1280,
+    960
+  ],
+  "sha256": "dd9e2ff4b379fc37a40c3f2a18347307a8df557c5fb29c507dcb111c9ef1ef22",
+  "changes": "Resized and WebP encoded; object-fit crop in display",
+  "illustration_only": true
+}

@@ -1,0 +1,19 @@
+{
+  "title": "File:Tumon (27224454434).jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Tumon_%2827224454434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Tumon_%2827224454434%29.jpg/1280px-Tumon_%2827224454434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Tumon_(27224454434).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "yuki5287 from Fukuoka city, Japan",
+  "description": "IMGP1683",
+  "name": "sunset",
+  "file": "docs/assets/sunset.webp",
+  "size": [
+    1280,
+    500
+  ],
+  "sha256": "00d2f9618a58f46373ba3b427ffdb58bf555eff9aea0272cd256c89d38702d09",
+  "changes": "Cropped to palms and sky, excluding unrelated hotel pool; WebP encoded; object-fit display",
+  "illustration_only": true
+}

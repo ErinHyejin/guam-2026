@@ -10,7 +10,7 @@
 5개 날짜 탭과 키보드 좌우/Home/End, 이전/다음, 일별/전체 표, 해시 직접 진입, 기기 로컬 체크리스트, 인쇄. 화면 간 색/자간/아이콘 어휘는 동일. reduced-motion 경로. 외부 지도는 새 창, noopener noreferrer.
 
 ## Photography
-퍼블릭 도메인 투몬만 풍경과 USGS 수중 사진을 자체 호스팅. 사진은 예시이며 현재 시설이나 물속 시야 증거가 아니다. PHOTO_SOURCES.json과 자산 sidecar에 원본·작가·변환·해시를 기록.
+대표사진과 5일의 사진은 서로 다른 원본을 사용한다. 날짜별로 진에어 항공기·투몬 수중 생태·차모로 빌리지·투몬 야자수와 하늘·괌 공항을 매핑한다. 퍼블릭 도메인과 CC BY 사진을 자체 호스팅하며 저작자·라이선스를 하단 사진 출처에서 확인할 수 있다. 사진은 예약 항공편·객실·연말 프로그램·실제 시야의 증거가 아니다. PHOTO_SOURCES.json과 asset sidecar/XMP에 원본·작가·변환·해시를 기록. 긴 안내 문구는 humanizer로 다듬되 날짜·금액·미확정 조건과 itinerary data는 유지한다.
 
 ## Credit
 Unslop by Damir Sokolovsky (@heydamir), CC BY 4.0. 싱가포르 페이지의 동일한 디자인 정리 원칙을 사용.

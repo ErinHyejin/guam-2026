@@ -31,5 +31,81 @@
     "sha256": "76d15acf931cffadd4f4e90ca11c5254160b43c9e5307942a21601fd042b3db3",
     "changes": "Resized WebP; displayed with object-fit crop",
     "illustration_only": true
+  },
+  {
+    "title": "File:(KOR-Incheon) Jin Air Boeing 737 MAX 8 HL8353 @ RKSI 2026-06-04.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg/1280px-%28KOR-Incheon%29_Jin_Air_Boeing_737_MAX_8_HL8353_%40_RKSI_2026-06-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:(KOR-Incheon)_Jin_Air_Boeing_737_MAX_8_HL8353_@_RKSI_2026-06-04.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "S5A-0043",
+    "description": "Boeing 737 MAX 8 HL8353 - LJ44 (TAG-ICN)",
+    "name": "departure",
+    "file": "docs/assets/departure.webp",
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "965e462ae39a29e1c40f664fd03f2fa7319b5a1611e20f02d6d1ad477cbc6caf",
+    "changes": "Resized and WebP encoded; object-fit crop in display",
+    "illustration_only": true
+  },
+  {
+    "title": "File:Chamorro Village1.JPG",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Chamorro_Village1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Chamorro_Village1.JPG/1280px-Chamorro_Village1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Chamorro_Village1.JPG",
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Abasaa",
+    "description": "Chamorro Village",
+    "name": "chamorro",
+    "file": "docs/assets/chamorro.webp",
+    "size": [
+      1280,
+      960
+    ],
+    "sha256": "dd9e2ff4b379fc37a40c3f2a18347307a8df557c5fb29c507dcb111c9ef1ef22",
+    "changes": "Resized and WebP encoded; object-fit crop in display",
+    "illustration_only": true
+  },
+  {
+    "title": "File:Tumon (27224454434).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Tumon_%2827224454434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Tumon_%2827224454434%29.jpg/1280px-Tumon_%2827224454434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tumon_(27224454434).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "yuki5287 from Fukuoka city, Japan",
+    "description": "IMGP1683",
+    "name": "sunset",
+    "file": "docs/assets/sunset.webp",
+    "size": [
+      1280,
+      500
+    ],
+    "sha256": "00d2f9618a58f46373ba3b427ffdb58bf555eff9aea0272cd256c89d38702d09",
+    "changes": "Cropped to palms and sky, excluding unrelated hotel pool; WebP encoded; object-fit display",
+    "illustration_only": true
+  },
+  {
+    "title": "File:Hafa Adai from the Guam Airport (49331968006).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Hafa_Adai_from_the_Guam_Airport_%2849331968006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Hafa_Adai_from_the_Guam_Airport_%2849331968006%29.jpg/1280px-Hafa_Adai_from_the_Guam_Airport_%2849331968006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hafa_Adai_from_the_Guam_Airport_(49331968006).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Daniel Ramirez from Honolulu, USA",
+    "description": "Until next time, which might be in a few months.",
+    "name": "airport",
+    "file": "docs/assets/airport.webp",
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "50ec299f4cfb2422e5fcdcedddf1a67a0308de890e1faa8660d23be99532f02b",
+    "changes": "Resized and WebP encoded; object-fit crop in display",
+    "illustration_only": true
   }
 ]

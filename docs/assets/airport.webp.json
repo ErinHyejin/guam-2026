@@ -1,0 +1,19 @@
+{
+  "title": "File:Hafa Adai from the Guam Airport (49331968006).jpg",
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/97/Hafa_Adai_from_the_Guam_Airport_%2849331968006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Hafa_Adai_from_the_Guam_Airport_%2849331968006%29.jpg/1280px-Hafa_Adai_from_the_Guam_Airport_%2849331968006%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Hafa_Adai_from_the_Guam_Airport_(49331968006).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "artist": "Daniel Ramirez from Honolulu, USA",
+  "description": "Until next time, which might be in a few months.",
+  "name": "airport",
+  "file": "docs/assets/airport.webp",
+  "size": [
+    1280,
+    720
+  ],
+  "sha256": "50ec299f4cfb2422e5fcdcedddf1a67a0308de890e1faa8660d23be99532f02b",
+  "changes": "Resized and WebP encoded; object-fit crop in display",
+  "illustration_only": true
+}
