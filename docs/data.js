@@ -48,9 +48,21 @@ window.TRIP_DATA = {
           "kind": "move",
           "details": [
             "크라운 플라자 12/28~1/1 예약. 새벽 도착이어도 예약 시작일을 12/29로 바꾸지 않기.",
-            "호텔에 예약 유지·노쇼 처리 방지 확인 필요. 공항 이동편은 미예약."
+            "호텔에 예약 유지·노쇼 처리 방지 확인 필요."
           ],
           "map": "https://www.google.com/maps/search/?api=1&query=Crowne%20Plaza%20Resort%20Guam",
+          "alternative": []
+        },
+        {
+          "time": "01:50",
+          "start": "01:50",
+          "title": "카카오 T 택시 · 공항에서 호텔로",
+          "kind": "move",
+          "details": [
+            "예약 완료. 네 명 모두 미국 여권으로 입국. 위탁 2개·기내 1개.",
+            "심사나 짐이 늦으면 앱에서 시간을 바꿀 수 있는지 확인. 24시간 전까지는 취소 수수료가 없음."
+          ],
+          "map": "https://www.google.com/maps/search/?api=1&query=Antonio%20B%20Won%20Pat%20International%20Airport",
           "alternative": []
         },
         {
@@ -260,13 +272,13 @@ window.TRIP_DATA = {
       "subtitle": "숙박은 1/1까지 유지. 새벽에 퇴실하고 아침 비행기로 돌아옵니다.",
       "events": [
         {
-          "time": "새벽",
-          "start": "02:00",
-          "title": "체크아웃 · 괌 공항 이동",
+          "time": "03:10",
+          "start": "03:10",
+          "title": "카카오 T 택시 · 호텔에서 괌 공항으로",
           "kind": "check",
           "details": [
-            "공항 도착 목표는 항공사 권고와 수속 시간 확인 후 결정. 고정 차량 시간은 아직 미정.",
-            "조용히 퇴실할 수 있게 전날 밤 정산·짐 정리."
+            "예약 완료. 발권서는 출발 3시간 전 도착을 권하고, 진에어 체크인 마감은 출발 50분 전. 03:25쯤 공항 도착 예정.",
+            "전날 밤 호텔 정산과 짐 정리. 연말 줄이 길면 앱에서 더 이른 시간으로 바꾸기."
           ],
           "map": "https://www.google.com/maps/search/?api=1&query=Antonio%20B%20Won%20Pat%20International%20Airport",
           "alternative": []
